@@ -25,6 +25,7 @@ backup/
 03_renders/
 backup
 geo
+dumps
 
 # OS Generated Files
 .DS_Store
